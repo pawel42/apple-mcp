@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.pawel42.apple-mcp.reminders</string>
+	<key>CFBundleName</key>
+	<string>reminders-mcp</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>reminders-mcp lets your AI assistant read and manage your reminders.</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>reminders-mcp lets your AI assistant read and manage your reminders.</string>
+</dict>
+</plist>
